@@ -1,0 +1,89 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    color: #fff;
+    transition: 0.3s;
+}
+
+/* Dark mode */
+body.dark {
+    background: #121212;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Container */
+main {
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Cards */
+.card {
+    background: rgba(255,255,255,0.1);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Form */
+.form-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input, select, button {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* Lista */
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    background: rgba(255,255,255,0.2);
+}
+
+/* Prioridades */
+.alta { border-left: 5px solid red; }
+.media { border-left: 5px solid orange; }
+.baixa { border-left: 5px solid green; }
+
+/* Concluído */
+.done {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Ações */
+.actions button {
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+/* Paginação */
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

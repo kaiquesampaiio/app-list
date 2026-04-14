@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Configurações básicas -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título da aplicação -->
+    <title>TaskFlow Pro</title>
+
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Cabeçalho com título e data dinâmica -->
+    <header>
+        <h1>🚀 TaskFlow Pro</h1>
+        <p id="datetime"></p>
+
+        <!-- Botão de alternar tema -->
+        <button id="toggleTheme" aria-label="Alternar tema">🌙</button>
+    </header>
+
+    <main>
+
+        <!-- Seção: Adicionar tarefa -->
+        <section class="card" aria-labelledby="titulo-nova">
+            <h2 id="titulo-nova">Nova Tarefa</h2>
+
+            <div class="form-group">
+                <!-- Campo de texto -->
+                <input 
+                    type="text" 
+                    id="taskInput" 
+                    placeholder="Digite sua tarefa"
+                    aria-label="Digite sua tarefa"
+                >
+
+                <!-- Seletor de prioridade -->
+                <select id="prioritySelect" aria-label="Selecionar prioridade">
+                    <option value="alta">Alta</option>
+                    <option value="media">Média</option>
+                    <option value="baixa">Baixa</option>
+                </select>
+
+                <!-- Botão adicionar -->
+                <button id="addTaskBtn">Adicionar</button>
+            </div>
+        </section>
+
+        <!-- Seção: Filtro -->
+        <section class="card" aria-labelledby="titulo-filtro">
+            <h2 id="titulo-filtro">Filtrar</h2>
+
+            <select id="filterSelect" aria-label="Filtrar tarefas">
+                <option value="all">Todas</option>
+                <option value="alta">Alta</option>
+                <option value="media">Média</option>
+                <option value="baixa">Baixa</option>
+                <option value="done">Concluídas</option>
+            </select>
+        </section>
+
+        <!-- Seção: Lista de tarefas -->
+        <section class="card" aria-labelledby="titulo-lista">
+            <h2 id="titulo-lista">Suas Tarefas</h2>
+
+            <ul id="taskList" aria-live="polite">
+                <!-- Conteúdo dinâmico -->
+            </ul>
+        </section>
+
+        <!-- Seção: Paginação -->
+        <section class="card pagination" aria-labelledby="titulo-paginacao">
+            <h3 id="titulo-paginacao">Paginação</h3>
+
+            <span>
+                Página <strong id="currentPage">1</strong> /
+                <span id="totalPages">1</span>
+            </span>
+
+            <span>
+                Total: <strong id="totalTasks">0</strong>
+            </span>
+
+            <div>
+                <button id="prevPageBtn" aria-label="Página anterior">⬅</button>
+                <button id="nextPageBtn" aria-label="Próxima página">➡</button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+
+</body>
+</html>
